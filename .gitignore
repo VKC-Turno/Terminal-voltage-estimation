@@ -1,0 +1,14 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebook artifacts
+.ipynb_checkpoints/
+
+# Generated data
+data/
+post_processed_data/

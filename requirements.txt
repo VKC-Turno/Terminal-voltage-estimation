@@ -1,0 +1,9 @@
+numpy
+pandas
+plotly
+plotly-express
+scikit-learn
+kaleido
+nbformat
+openpyxl
+pillow
