@@ -8,6 +8,7 @@ venv/
 
 # Notebook artifacts
 .ipynb_checkpoints/
+terminal_voltage.ipynb
 
 # Generated data
 data/
