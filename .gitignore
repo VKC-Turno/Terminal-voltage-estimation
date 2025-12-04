@@ -12,3 +12,4 @@ venv/
 # Generated data
 data/
 post_processed_data/
+results/
